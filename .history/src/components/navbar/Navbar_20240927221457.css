@@ -1,0 +1,73 @@
+.navbar {
+  display: flex;
+  justify-content: start;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  width: 150px;
+  height: 150px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.card .icon {
+  font-size: 40px;
+  color: #00ffff;
+}
+
+.card .title {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #00ffff;
+  text-transform: uppercase;
+}
+
+.card.selected {
+  border-color: #00ffff;
+  box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+}
+
+.card.selected .icon {
+  color: #00ffff;
+  filter: drop-shadow(0 0 6px #00ffff);
+}
+
+.card.selected .title {
+  color: #00ffff;
+}
+
+/* For creating the border effect */
+.card.selected:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 2px solid #00ffff;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.card.selected:after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  opacity: 0.8;
+  pointer-events: none;
+}

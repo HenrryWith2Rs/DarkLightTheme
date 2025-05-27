@@ -1,0 +1,78 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 140px;
+  width: 200px;
+  position: relative;
+  background: var(--clr-primary-dark); /* Use primary dark color */
+  border-radius: 4px; /* Slightly rounded corners */
+  box-shadow: 0 0 10px var(--clr-secondary-light); /* Glow effect using secondary light */
+  transition: var(--transition-default);
+}
+
+.card:hover {
+  border-color: var(--clr-accent-dark); /* Brighter accent blue on hover */
+  box-shadow: 0 0 20px var(--clr-accent-dark); /* Stronger glow on hover */
+}
+
+.icon-title-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: calc(100% - 5px); /* Adjust height to account for space and underline */
+  border: 3px solid var(--clr-secondary-light); /* Accent light blue border */
+}
+
+.icon-title-wrapper:hover {
+  border: 3px solid var(--clr-accent-light); /* Accent light blue border */
+  border-color: var(--clr-accent-dark); /* Brighter accent blue on hover */
+  box-shadow: 0 0 20px var(--clr-accent-dark); /* Stronger glow on hover */
+}
+
+.icon-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.icon {
+  color: var(--clr-secondary-light); /* Light blue color for the icon */
+  filter: drop-shadow(0 0 5px var(--clr-secondary-light)); /* Glow effect */
+}
+
+.card:hover .icon {
+  color: var(--clr-primary-light);
+
+  box-shadow: 0 0 20px var(--clr-accent-dark); /* Stronger glow on hover */
+}
+
+.title-section {
+  width: 100%;
+  padding: 5px;
+  background-color: var(--clr-secondary-dark); /* Semi-transparent black background */
+  text-align: start;
+}
+
+.title {
+  color: var(--clr-accent-dark); /* White color for the title */
+  font-size: 14px;
+  text-transform: uppercase;
+  font-family: 'Source Code Pro', monospace;
+}
+
+.underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: var(--clr-secondary-light); /* Solid accent blue underline */
+}
+
+.card:hover .underline {
+  background-color: var(--clr-accent-dark);
+  box-shadow: 0 0 20px var(--clr-accent-dark); /* Stronger glow on hover */
+}

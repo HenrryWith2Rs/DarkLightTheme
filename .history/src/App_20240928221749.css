@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Source+Code+Pro:wght@400;600;700&display=swap');
+
+/* Reset and global box-sizing */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+/* Design tokens (global variables) */
+:root {
+  --clr-white: rgba(255, 255, 255, 1); /* Pure white */
+  --clr-black: rgba(0, 0, 0, 1); /* Pure black */
+  --clr-primary-dark: rgba(10, 26, 41, 0.5); /* Dark background with slight transparency */
+  --clr-primary-light: rgba(229, 247, 255, 1); /* Light blue/white */
+  --clr-secondary-dark: rgba(0, 0, 0, 0.6); /* Semi-transparent black for overlays */
+  --clr-secondary-light: rgba(133, 195, 235, 0.5); /* Light accent blue with transparency */
+  --clr-accent-dark: rgba(133, 195, 235, 1); /* Solid accent blue */
+  --clr-accent-light: rgba(0, 123, 153, 1); /* Darker cyan blue */
+
+  /* Backgrounds with gradient overlays using global variables */
+  --bg-dark-gradient: linear-gradient(var(--clr-primary-dark), var(--clr-accent-dark));
+  --bg-light-gradient: linear-gradient(var(--clr-primary-light), var(--clr-accent-light));
+
+  --bg-image-dark: url('src/assets/cityscape.jpg') no-repeat center center / cover;
+  --bg-image-light: url('src/assets/cityscape.jpg') no-repeat center center / cover;
+
+  --bg-color-dark: var(--bg-dark-gradient), var(--bg-image-dark);
+  --bg-color-light: var(--bg-light-gradient), var(--bg-image-light);
+
+  --text-color-dark: var(--clr-white); /* White text on dark backgrounds */
+  --text-color-light: var(--clr-primary-dark); /* Dark text on light backgrounds */
+  --accent-color-dark: var(--clr-accent-dark);
+  --accent-color-light: var(--clr-accent-light);
+
+  --transition-default: all 300ms ease-in-out;
+}
+
+/* Global styling */
+body {
+  background: var(--bg-color-dark);
+  color: var(--text-color-dark);
+  transition: var(--transition-default);
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.layout {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+.main-content {
+  width: 85%;
+}
+
+.App::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-color-dark);
+  filter: grayscale(0.4) blur(5px);
+  z-index: -1; /* Make sure the background stays behind other content */
+}
+
+.App.light::before {
+  background: var(--bg-color-light);
+  filter: grayscale(0.4) blur(5px);
+}
+
+/* Link styles */
+a {
+  color: var(--accent-color-dark); /* Neon cyan by default */
+  text-decoration: none;
+}
+
+.App.light a {
+  color: var(--accent-color-light); /* Darker cyan in light mode */
+}

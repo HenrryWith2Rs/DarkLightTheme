@@ -1,0 +1,13 @@
+/* Card.css */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icon {
+  font-size: 48px; /* Adjust size as needed */
+  color: rgba(0, 234, 255, 0.7); /* Cyan color */
+  filter: drop-shadow(0 0 10px rgba(0, 234, 255, 0.7)); /* Blueish glow */
+}

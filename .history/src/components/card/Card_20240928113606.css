@@ -1,0 +1,5 @@
+/* Card.css */
+.card {
+  display: flex;
+  flex-direction: row;
+}

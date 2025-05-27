@@ -1,0 +1,45 @@
+/* Card.css */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 138px;
+  width: 188px;
+}
+
+.icon-title-wrapper {
+  display: flex;
+  flex-direction: column;
+  outline: 2px solid var(--clr-primary-light);
+  width: 100%;
+  height: 100%;
+}
+
+.icon-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.title-section {
+  width: 100%;
+  height: 30px;
+  padding: 10px;
+  background-color: var(--clr-primary-dark);
+}
+
+.title {
+  color: var(--text-color-dark);
+  text-transform: uppercase;
+}
+
+.underline {
+  width: 100%;
+  height: 10px;
+  margin-top: 10px;
+  background-color: var(--clr-accent-dark);
+}

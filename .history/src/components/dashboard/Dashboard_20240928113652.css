@@ -1,0 +1,5 @@
+/* Dashboard.css */
+.dashboard {
+  display: flex;
+  flex-direction: row;
+}

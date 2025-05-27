@@ -1,0 +1,6 @@
+/* Content.css */
+.content {
+  border: 3px solid var(--accent-color-dark);
+  display: flex;
+  flex-grow: 1;
+}

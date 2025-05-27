@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: var(--clr-primary-dark); /* Using your primary dark color */
+  color: var(--clr-white); /* Using white text color */
+  font-family: 'Bai Jamjuree', sans-serif; /* Using the Bai Jamjuree font */
+  transition: var(--transition-default); /* Applying your default transition */
+}
+
+.toggle-button {
+  display: inline-block; /* Allows the button to only take up necessary width */
+  background-color: var(--clr-accent-dark); /* Neon cyan accent for dark mode */
+  color: var(--clr-white);
+  padding: 10px 20px; /* Keep padding for a nice clickable area */
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition-default);
+}
+
+.toggle-button:hover {
+  background-color: var(--clr-accent-light); /* Darker accent on hover */
+}
+
+.navbar.light {
+  background-color: var(--clr-primary-light); /* Light mode background */
+  color: var(--clr-black); /* Text color for light mode */
+}
+
+.navbar.light .toggle-button {
+  background-color: var(--clr-accent-light); /* Darker accent for light mode */
+  color: var(--clr-black);
+}
+
+.navbar.light .toggle-button:hover {
+  background-color: var(--clr-accent-dark); /* Neon cyan accent on hover */
+}

@@ -1,0 +1,13 @@
+/* Topbar.css */
+.topbar {
+  border: 3px solid var(--accent-color-dark);
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.topbar-buttons {
+  display: flex;
+  flex-direction: column;
+}

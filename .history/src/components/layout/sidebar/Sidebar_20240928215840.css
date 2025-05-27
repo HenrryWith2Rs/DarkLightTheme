@@ -1,0 +1,10 @@
+/* Sidebar.css */
+.sidebar {
+  border: 3px solid var(--accent-color-dark);
+  width: 15%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}

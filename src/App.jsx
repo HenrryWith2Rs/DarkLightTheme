@@ -1,19 +1,23 @@
 // src/App.jsx
-import React, { useContext } from 'react';
-import Navbar from './components/Navbar';
+import { useContext } from 'react';
 import { ThemeContext } from './context/ThemeContext';
 import './App.css';
+import Topbar from './components/layout/topbar/Topbar';
+import Sidebar from './components/layout/sidebar/Sidebar';
+import Content from './components/content/Content';
 
 function App() {
   const { theme } = useContext(ThemeContext);
 
   return (
     <div className={`App ${theme}`}>
-      <Navbar />
-      <main>
-        <p>This is the main content area.</p>
-        <p>You have choseen {theme} theme</p>
-      </main>
+      <div className="layout">
+        <Sidebar />
+        <div className="main-content">
+          <Topbar />
+          <Content />
+        </div>
+      </div>
     </div>
   );
 }

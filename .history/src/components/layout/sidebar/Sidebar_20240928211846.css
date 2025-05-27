@@ -1,0 +1,4 @@
+/* Sidebar.css */
+.sidebar {
+  border: 3px solid var(--accent-color-dark);
+}

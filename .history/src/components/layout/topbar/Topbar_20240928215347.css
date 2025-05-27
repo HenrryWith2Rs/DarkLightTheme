@@ -1,0 +1,22 @@
+/* Topbar.css */
+.topbar {
+  border: 3px solid var(--accent-color-dark);
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar-logo {
+  border: 3px solid var(--accent-color-dark);
+  height: 100px;
+}
+
+.topbar-buttons {
+  border: 3px solid var(--accent-color-dark);
+  width: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}

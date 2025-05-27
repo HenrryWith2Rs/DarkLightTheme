@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Source+Code+Pro:wght@400;600;700&display=swap');
+
+/* Reset and global box-sizing */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root,
+.app,
+.content {
+  height: 100%;
+  width: 100%;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+/* Design tokens (global variables) */
+:root {
+  --clr-primary-dark: #0a1a29; /* Deep blue for primary elements */
+  --clr-secondary-dark: #102a44; /* Slightly lighter deep blue */
+  --clr-primary-light: #e5f7ff; /* Light cyan for primary elements */
+  --clr-secondary-light: #b0d4e3; /* Soft blue for light mode */
+  --clr-white: #ffffff;
+  --clr-black: #000000;
+  --clr-accent-dark: #00eaff; /* Neon cyan accent for dark mode */
+  --clr-accent-light: #007b99; /* Darker accent for light mode */
+  --transition-default: all 300ms ease-in-out;
+
+  /* Gradient overlays */
+  --dark-overlay: linear-gradient(rgba(10, 26, 41, 0.85), rgba(16, 42, 68, 0.85)); /* Dark blue gradient */
+  --light-overlay: linear-gradient(rgba(229, 247, 255, 0.85), rgba(176, 212, 227, 0.85)); /* Soft blue gradient */
+
+  /* Backgrounds */
+  --bg-color-dark: var(--dark-overlay);
+  --bg-color-light: var(--light-overlay);
+
+  --text-color-dark: var(--clr-white);
+  --text-color-light: var(--clr-primary-dark);
+  --accent-color-dark: var(--clr-accent-dark);
+  --accent-color-light: var(--clr-accent-light);
+
+  /* Glassmorphism variables */
+  --glass-bg: rgba(0, 234, 255, 0.2); /* Semi-transparent cyan */
+  --glass-border: rgba(0, 234, 255, 0.4); /* Brighter border */
+  --glass-blur: 25px; /* Increased blur for more effect */
+}
+
+/* Global styling */
+body {
+  font-family: 'Source Code Pro', sans-serif;
+  background: var(--bg-color-dark); /* Default to dark theme background */
+  color: var(--text-color-dark);
+  transition: var(--transition-default);
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-color-dark) url('src/assets/elevate-logo-dark.png') no-repeat center center / contain;
+}
+
+.App.light {
+  background: var(--bg-color-light) url('src/assets/elevate-logo-light.png') no-repeat center center / contain;
+}
+
+.App::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(circle, var(--accent-color-dark) 30%, transparent 70%);
+
+  opacity: 0.6;
+  transition: var(--transition-default);
+}
+
+.App.light::before {
+  background: radial-gradient(circle, var(--accent-color-light) 30%, transparent 70%);
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Glassmorphism style */
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Button styles */
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* Link styles */
+a {
+  color: var(--accent-color-dark); /* Neon cyan by default */
+  text-decoration: none;
+}
+
+.App.light a {
+  color: var(--accent-color-light); /* Darker cyan in light mode */
+}

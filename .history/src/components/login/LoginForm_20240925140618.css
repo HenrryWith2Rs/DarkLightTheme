@@ -1,0 +1,47 @@
+/* Optional styles for the LoginForm component */
+.login-form {
+  width: 300px; /* Set a fixed width for the form */
+  padding: 20px;
+  border-radius: 12px; /* Use rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 15px; /* Spacing between form groups */
+}
+
+label {
+  display: block; /* Make labels block elements */
+  margin-bottom: 5px; /* Space between label and input */
+  color: var(--text-color); /* Use text color variable */
+}
+
+input {
+  width: 100%; /* Full width input */
+  padding: 10px;
+  border: 1px solid var(--glass-border); /* Border using the glassmorphism variable */
+  border-radius: 6px; /* Rounded corners for inputs */
+  background: rgba(255, 255, 255, 0.1); /* Semi-transparent background for inputs */
+  color: var(--text-color); /* Use text color variable */
+  transition: var(--transition-default); /* Transition for smooth effect */
+}
+
+input:focus {
+  border-color: var(--accent-color); /* Highlight border on focus */
+  outline: none; /* Remove default outline */
+}
+
+button {
+  width: 100%; /* Full width button */
+  padding: 10px;
+  background-color: var(--accent-color); /* Accent color for button */
+  color: var(--clr-white); /* White text for button */
+  border: none; /* No border */
+  border-radius: 6px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor */
+  transition: var(--transition-default); /* Transition for hover effect */
+}
+
+button:hover {
+  background-color: rgba(0, 255, 147, 0.8); /* Slightly lighter on hover */
+}
